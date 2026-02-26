@@ -1,18 +1,5 @@
-# airbnb Full-Stack Web Application 🚀
-
-<p align="center">
-  <b style="color: blue;  ">Visitor count</b>
-  <br>
-  <a style="" href="https://github.com/Mohit-rajak">
-  <img src="https://profile-counter.glitch.me/airbnb-project/count.svg" />
-  </a>
-</p>
-
----
-
+# Airbnb Full-Stack Website 🚀
 <a style="" href="#"></a>
-
----
 
 ## Table of Contents
 
@@ -21,11 +8,9 @@
 -   [Key Features](#key-features)
 -   [How to Install](#how-to-install)
 -   [Challenges & Solutions](#challenges--solutions)
--   [Special Thanks](#special-thanks)
 -   [Author](#author)
 -   [Project Link](#project-link)
 -   [Thank You](#thank-you)
--   [Ex- Image](#ex--image)
 
 ## Project Overview
 
@@ -93,8 +78,8 @@ Follow these steps to set up and run the project locally:
 1.  **Clone the Repository:**
 
     ```bash
-    git clone https://github.com/Mohit-Rajak/Airbnb_Project.git
-    cd Airbnb_Project
+    git clone https://github.com/Mohit-Rajak/AirbnbWebsite
+    cd AirbnbWebsite
     ```
 
 2.  **Install Dependencies:**

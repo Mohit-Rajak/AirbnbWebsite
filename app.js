@@ -70,7 +70,10 @@ const sessionOptions = {
 // app.get("/", (req, res) => {
 //   res.send("Hi, I am root");
 // });
+<<<<<<< HEAD
 
+=======
+>>>>>>> 9d695e08db21c4e30024cdc92c25ee48b6d613cf
 app.get("/", (req, res) => {
   res.redirect("/listings"); // Redirects to the listings page
 });
